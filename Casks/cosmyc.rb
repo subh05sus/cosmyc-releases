@@ -2,8 +2,8 @@
 #   brew tap subh05sus/cosmyc https://github.com/subh05sus/cosmyc-releases
 #   brew install --cask cosmyc
 cask "cosmyc" do
-  version "1.0.3"
-  sha256 "09fbac0176371e235d664d7da72a88e27c81f311a4190f3633abdaba3b25fdf8"
+  version "1.0.4"
+  sha256 "baee560baaeab91c05cc80e9b997d7dea96ea51ca01f024b240425af6bfa3828"
 
   url "https://github.com/subh05sus/cosmyc-releases/releases/download/v#{version}/Cosmyc_#{version}_universal.dmg"
   name "Cosmyc"
