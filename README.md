@@ -10,7 +10,8 @@ Mac. Everything stays on your Mac.
 Download the newest DMG from [Releases](https://github.com/subh05sus/cosmyc-releases/releases/latest), or:
 
 ```sh
-brew install --cask subh05sus/cosmyc-releases/cosmyc
+brew tap subh05sus/cosmyc https://github.com/subh05sus/cosmyc-releases
+brew install --cask cosmyc
 ```
 
 or
